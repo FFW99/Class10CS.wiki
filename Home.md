@@ -9,7 +9,7 @@ the content of the book might change after some years.
 
 <h2 align="center"> ABOUT THE CO-AUTHOR</h2>
 
-He is also a student from the same batch ... [ Co-author will write later by himself ...]
+He is also a student from the same batch ... [ Co-author will write later ...]
 
 <h2 align="center"> ABOUT THE TEXTBOOK </h2>
 
