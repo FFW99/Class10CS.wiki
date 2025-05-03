@@ -9,7 +9,7 @@ the content of the book might change after some years.
 
 <h2 align="center"> ABOUT THE CO-AUTHOR</h2>
 
-He is also a student from the same batch ... [ Co-author will write later ...]
+He is a friend of mine which is also from the same batch ... [ Co-author will write later ...]
 
 <h2 align="center"> ABOUT THE TEXTBOOK </h2>
 
@@ -18,8 +18,5 @@ He is also a student from the same batch ... [ Co-author will write later ...]
 <h2 align="center"> ABOUT THE PROJECT </h2>
 
 --- will write more later ---
-
-
-<h3 align="center">NON-COMERCIAL | EDUCTIONAL PURPOSE PROJECT</h1>
 
 
